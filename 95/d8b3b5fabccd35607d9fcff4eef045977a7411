@@ -1,0 +1,15 @@
+enpicom/logo.py
+  h_0427619d2fae9a 15
+  h_0427619d2fae9a 80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "95d8b3b5fabccd35607d9fcff4eef045977a7411",
+  "prompts": {},
+  "humans": {
+    "h_0427619d2fae9a": {
+      "author": "Michiel Gielen <maistrotoad@gmail.com>"
+    }
+  }
+}
