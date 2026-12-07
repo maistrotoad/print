@@ -1,0 +1,26 @@
+enpicom/logo.py
+  s_4b6e5b44fe7111::t_93b8cb0284493a 12-14,16-18,33-41,44-50
+  s_4b6e5b44fe7111::t_f2b1c6da330254 55-57
+  s_4b6e5b44fe7111::t_9f6a42b0ac919d 11,15,19-32,43,54,60-61,64-72,75-79,81,85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a6fbd6944a68bb60058bcfa3b5913be85a0d1aeb",
+  "prompts": {},
+  "humans": {
+    "h_0427619d2fae9a": {
+      "author": "Michiel Gielen <maistrotoad@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_4b6e5b44fe7111": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "487bcc48-56b4-4b34-987c-c18c01b450e5",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Michiel Gielen <maistrotoad@gmail.com>"
+    }
+  }
+}
